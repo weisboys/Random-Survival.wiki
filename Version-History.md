@@ -3,7 +3,7 @@ This is an archive of all Random Survival versions.
 # 1.1 
 Upcoming release
 #### Additions/Changes
-* Adds [/rsnotify](https://github.com/weisboys/Random-Survival/wiki/Commands-and-Permissions)
+* Added [/rsnotify](https://github.com/weisboys/Random-Survival/wiki/Commands-and-Permissions)
 * A message is now sent when drops are reset
 * Color and format changes to messages
 #### Bug fixes

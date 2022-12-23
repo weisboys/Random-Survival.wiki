@@ -1,7 +1,7 @@
 This is an archive of all Random Survival versions. 
 
 # 1.1 
-Upcoming release
+December 23rd, 2022
 #### Additions/Changes
 * Added [/rsnotify](https://github.com/weisboys/Random-Survival/wiki/Commands-and-Permissions)
 * A message is now sent when drops are reset
